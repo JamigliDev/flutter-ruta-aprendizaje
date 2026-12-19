@@ -1,89 +1,138 @@
-# Ruta de aprendizaje para Flutter
-Este repositorio contiene una guía de aprendizaje para aquellos interesados en desarrollar aplicaciones móviles con Flutter. La ruta de aprendizaje ha sido diseñada para proporcionar una base sólida en programación y desarrollo móvil antes de adentrarse en el mundo de Flutter. Este es un recurso ideal para desarrolladores principiantes o aquellos que desean mejorar sus habilidades en el desarrollo móvil con Flutter.
+# Ruta de aprendizaje de Flutter
 
-## Temario
-La ruta de aprendizaje se divide en los siguientes puntos principales:
+Una ruta en español para aprender a crear apps móviles con Flutter, desde cero hasta publicar en las tiendas. Está pensada para quien empieza a programar o viene de otro lenguaje.
 
-### Fundamentos de programación
-### Desarrollo de aplicaciones móviles
-### Introducción a Flutter
-### Desarrollo de aplicaciones con Flutter
-### Publicación de aplicaciones
+La ruta tiene cinco módulos en orden. Cada uno dice qué vas a saber hacer al terminarlo, cuánto tiempo calcular, qué recursos usar y qué práctica hacer para comprobarlo.
 
-Cada uno de estos puntos incluye una serie de temas y recursos que cubren los conocimientos necesarios para aprender Flutter.
+Casi todos los recursos oficiales de Flutter y Dart están en inglés. Cuando hay una buena opción en español, aparece en la tabla del módulo.
 
-## Fundamentos de programación
-Esta sección, pretende cubrir los fundamentos de programación necesarios para poder seguir la ruta de aprendizaje en Flutter. Esto incluye los siguientes temas:
+## Contenido
 
-* Introducción a la programación
-* Variables y tipos de datos
-* Estructuras de control de flujo
-* Funciones y procedimientos
-* Programación orientada a objetos
+0. [Fundamentos de programación](#0-fundamentos-de-programación)
+1. [Dart](#1-dart)
+2. [Primeros pasos con Flutter](#2-primeros-pasos-con-flutter)
+3. [Apps reales: estado, datos y pruebas](#3-apps-reales-estado-datos-y-pruebas)
+4. [Publicar en las tiendas](#4-publicar-en-las-tiendas)
 
-### Recursos recomendados
-* Introducción a la programación: [Curso en Udemy](https://www.udemy.com/course/introduccion-a-la-programacion/)
-* Libro Metodología de Programación: [Libro en PDF](https://www.mheducation.es/bcv/guide/capitulo/8448150414.pdf)
-* Curso Programación: [Curso en YouTube](https://www.youtube.com/watch?v=7TKY-jksHRQ&ab_channel=YoneyGallardo)
-* Curso POO: [Programación Orientada a Objetos por TodoCode](https://www.youtube.com/playlist?list=PLQxX2eiEaqbwNP20GMMCjRslRq2lOLWlg)
+[Cómo usar esta ruta](#cómo-usar-esta-ruta) · [Contribuir](#contribuir) · [Licencia](#licencia)
 
-## Desarrollo de aplicaciones móviles
-En esta sección, se pretende cubrir los fundamentos del desarrollo de aplicaciones móviles necesarios para poder seguir la ruta de aprendizaje en Flutter. Esto incluye los siguientes temas:
+## 0. Fundamentos de programación
 
-* Introducción al desarrollo móvil
-* Diseño de interfaces de usuario
-* Conectividad y almacenamiento
-* Pruebas y depuración de aplicaciones móviles
-* Optimización de aplicaciones móviles
+Si ya programas en cualquier lenguaje, salta al módulo 1.
 
-### Recursos recomendados
-* Documentación de Android: https://developer.android.com/docs
-* Curso "Desarrollo Programación Android" en YT: [Curso por MoureDev](https://www.youtube.com/playlist?list=PLNdFk2_brsRdYF0FXDtSaGvluzBNHRbNe)
-* Libro "iOS Programming: The Big Nerd Ranch Guide" de Christian Keur y Aaron Hillegass: [Libro en Amazon](https://www.amazon.com/iOS-Programming-Ranch-Guide-Guides/dp/0135264022)
-* Curso "Flutter: Tu guía completa de desarrollo para IOS y Android" en Udemy: [Curso de Fernando Herrera](https://www.udemy.com/course/flutter-ios-android-fernando-herrera/)
+**Al terminar sabrás:** escribir programas pequeños con variables, condiciones, ciclos y funciones, y modelar datos con clases y objetos.
 
-## Introducción a Flutter
-En esta sección, se pretende curbrir los fundamentos de Flutter necesarios para comenzar a desarrollar aplicaciones móviles con este framework. Esto incluye los siguientes temas:
+**Tiempo estimado:** 20 a 30 horas.
 
-* Instalación y configuración de Flutter
-* Estructura de un proyecto de Flutter
-* Widgets y Material Design
-* Manejo de eventos y navegación
-* Integración de paquetes y plugins
+**Temas:** variables y tipos de datos, control de flujo, funciones, programación orientada a objetos.
 
-### Recursos recomendados
-* Documentación de Flutter: https://flutter.dev/docs
-* Curso "Flutter desde cero - Guía completa con arquitectura limpia" en Udemy: [Curso de Darwin Morocho](https://www.udemy.com/course/flutter-desde-cero-darwin-morocho/)
-* Libro "Flutter in Action" de Eric Windmill: [Libro de Eric Windmill](https://www.manning.com/books/flutter-in-action)
-* Curso "Flutter desde cero" en Platzi: [Curso por Anahí Salgado](https://platzi.com/clases/flutter/)
-* Curso "Aprender Flutter" en YouTube: [Curso por Código Correcto](https://www.youtube.com/playlist?list=PLutrh4gv1YI8ap4JO23lN81JOSZJ3i5OO)
+| Recurso | Tipo | Idioma | Costo | Por qué |
+| --- | --- | --- | --- | --- |
+| [Curso de programación, Yoney Gallardo](https://www.youtube.com/watch?v=7TKY-jksHRQ) | Video | Español | Gratis | Cubre la lógica básica sin atarse a un lenguaje. |
+| [Programación orientada a objetos, TodoCode](https://www.youtube.com/playlist?list=PLQxX2eiEaqbwNP20GMMCjRslRq2lOLWlg) | Lista de videos | Español | Gratis | Clases, herencia y encapsulamiento, que usarás en cada widget. Los ejemplos son en Java, pero los conceptos son los mismos en Dart. |
+| [Metodología de la programación, McGraw-Hill (capítulo)](https://www.mheducation.es/bcv/guide/capitulo/8448150414.pdf) | Libro (PDF) | Español | Gratis | Referencia escrita para repasar algoritmos. |
 
-## Publicación de aplicaciones
-En esta sección, se prentenden cubrir los pasos necesarios para publicar aplicaciones móviles desarrolladas con Flutter en las tiendas de aplicaciones de iOS y Android. Esto incluye los siguientes temas:
+**Práctica:** un programa que pida una lista de gastos, calcule el total y el promedio, y avise si alguno supera un límite. Sale bien si usa al menos una función y una clase `Gasto`.
 
-* Preparación de la aplicación para su publicación
-* Creación de cuentas de desarrollador
-* Firma de la aplicación y creación de certificados
-* Generación de archivos de carga y envío a las tiendas
-* Aprobación y seguimiento del proceso de revisión
+## 1. Dart
 
-### Recursos recomendados
-* Guía "Publishing to the App Store" de Apple: [Guía aquí](https://developer.apple.com/app-store/submissions/)
-* Guía "Publishing Your App" de Google Play: [Guía aquí](https://developer.android.com/studio/publish)
-* Video "Haz estas 3 cosas antes de subir tu APP a la PLAYSTORE" en YouTube: [Video de AristiDevs](https://youtu.be/f02ZOf76qwk)
-* Video "¿Cómo subir una App a App Store SIN SUFRIR?" en YouTube: [Directo por Actualízatec](https://www.youtube.com/watch?v=IlWkfCy3I9I&ab_channel=Actual%C3%ADzatec)
+Flutter se escribe en Dart. Este módulo es corto si ya conoces un lenguaje con clases, como Java, Kotlin, Swift o C#.
 
-### Mención espececial
-Si estás interesado en seguir aprendiendo sobre Flutter y estar al día en las últimas tendencias del desarrollo móvil, te invito a visitar mi canal de YouTube. En él encontrarás tutoriales y explicaciones detalladas sobre el uso de Flutter, consejos y trucos para mejorar tu productividad y todo lo que necesitas para desarrollar aplicaciones móviles de alta calidad. ¡Suscríbete a mi canal y comienza tu viaje en Flutter hoy mismo!
+**Al terminar sabrás:** escribir y ejecutar programas en Dart, usar null safety, colecciones, clases y código asíncrono con `async` y `await`.
 
-(Aquí mi súper canal!!)[https://www.youtube.com/@jamiglidev]
+**Tiempo estimado:** 8 a 12 horas.
 
+**Temas:** sintaxis y tipos, null safety, colecciones, clases y mixins, funciones de orden superior, `Future`, `async`/`await` y `Stream`.
 
-## Cómo usar este repositorio
-Cada tema en la ruta de aprendizaje incluye una breve descripción de los conceptos clave y enlaces a recursos adicionales. Los estudiantes pueden seguir la ruta de aprendizaje en orden o saltar a temas específicos según sus necesidades. Los ejemplos de código se incluyen en este repositorio para ayudar a los estudiantes a aplicar lo que han aprendido.
+| Recurso | Tipo | Idioma | Costo | Por qué |
+| --- | --- | --- | --- | --- |
+| [Tutorial de Dart](https://dart.dev/learn/tutorial) | Tutorial interactivo | Inglés | Gratis | El punto de partida oficial; construyes una app de terminal paso a paso. |
+| [DartPad](https://dartpad.dev) | Editor en el navegador | Inglés | Gratis | Prueba código sin instalar nada. |
+| [Entender null safety](https://dart.dev/null-safety/understanding-null-safety) | Documentación | Inglés | Gratis | Es el concepto que más confunde al llegar a Dart. |
+| [Programación asíncrona](https://dart.dev/libraries/async/async-await) | Documentación | Inglés | Gratis | Toda app que lee datos de internet lo necesita. |
+
+**Práctica:** reescribe en Dart el programa de gastos del módulo 0 y agrega una función asíncrona que simule cargar los gastos con `Future.delayed`. Sale bien si compila sin advertencias de null safety.
+
+## 2. Primeros pasos con Flutter
+
+**Al terminar sabrás:** instalar Flutter, crear un proyecto, construir pantallas con widgets, responder a toques del usuario y moverte entre pantallas.
+
+**Tiempo estimado:** 15 a 20 horas.
+
+**Temas:** instalación, estructura de un proyecto, widgets sin estado y con estado, layout y restricciones, interactividad, navegación, Material Design y lineamientos de iOS.
+
+| Recurso | Tipo | Idioma | Costo | Por qué |
+| --- | --- | --- | --- | --- |
+| [Ruta oficial de Dart y Flutter](https://docs.flutter.dev/learn/pathway) | Tutorial guiado | Inglés | Gratis | Instalación, tres apps pequeñas y videos de cómo funciona Flutter por dentro. |
+| [Tu primera app de Flutter](https://codelabs.developers.google.com/codelabs/flutter-codelab-first) | Codelab | Inglés | Gratis | Una app completa con estado y navegación, guiada paso a paso. |
+| [Construir layouts](https://docs.flutter.dev/ui/layout) y [entender las restricciones](https://docs.flutter.dev/ui/layout/constraints) | Documentación | Inglés | Gratis | Explican por qué un widget no ocupa el espacio que esperabas. |
+| [Navegación y rutas](https://docs.flutter.dev/ui/navigation) | Documentación | Inglés | Gratis | Cuándo basta `Navigator` y cuándo conviene `go_router`. |
+| [Flutter, móvil: de cero a experto, Fernando Herrera](https://www.udemy.com/course/flutter-cero-a-experto/) | Curso | Español | De pago (opcional) | Alternativa en español que cubre los módulos 1 a 4, con go_router, Riverpod y BLoC. |
+
+**Práctica:** una app de dos pantallas: una lista de tareas y el detalle de cada tarea. Sale bien si puedes agregar una tarea, marcarla como hecha y volver a la lista sin perder el cambio.
+
+## 3. Apps reales: estado, datos y pruebas
+
+**Al terminar sabrás:** manejar el estado de una app que crece, leer datos de una API, guardarlos en el dispositivo, organizar el código en capas, escribir pruebas y revisar la accesibilidad.
+
+**Tiempo estimado:** 25 a 35 horas.
+
+**Temas:** gestión de estado, peticiones HTTP y JSON, persistencia local, arquitectura de apps, pruebas unitarias, de widgets y de integración, accesibilidad, paquetes de pub.dev.
+
+| Recurso | Tipo | Idioma | Costo | Por qué |
+| --- | --- | --- | --- | --- |
+| [Gestión de estado](https://docs.flutter.dev/data-and-backend/state-mgmt/intro) | Documentación | Inglés | Gratis | Explica el enfoque declarativo antes de elegir un paquete. |
+| [Obtener datos de internet](https://docs.flutter.dev/cookbook/networking/fetch-data) | Receta | Inglés | Gratis | Petición, conversión de JSON y manejo de errores en un ejemplo corto. |
+| [Guardar datos clave-valor](https://docs.flutter.dev/cookbook/persistence/key-value) y [elegir una base de datos](https://docs.flutter.dev/data-and-backend/persistence/choose-a-database) | Receta y guía | Inglés | Gratis | De `shared_preferences` a bases de datos locales y en la nube. |
+| [Arquitectura de apps](https://docs.flutter.dev/app-architecture) | Guía | Inglés | Gratis | La arquitectura recomendada por el equipo de Flutter (MVVM). |
+| [Pruebas](https://docs.flutter.dev/testing/overview) | Documentación | Inglés | Gratis | Los tres tipos de prueba y cuándo usar cada uno. |
+| [Accesibilidad](https://docs.flutter.dev/ui/accessibility) | Documentación | Inglés | Gratis | Lectores de pantalla, contraste y tamaño de texto. |
+| [Flutter desde cero, Darwin Morocho](https://www.udemy.com/course/flutter-desde-cero-darwin-morocho/) | Curso | Español | De pago (opcional) | Profundiza en arquitectura limpia en español. |
+
+**Práctica:** amplía la app de tareas para que las guarde en el dispositivo y cargue una lista inicial desde una API pública. Sale bien si las tareas siguen ahí al cerrar y abrir la app, y si tiene al menos una prueba de widget que pase.
+
+## 4. Publicar en las tiendas
+
+**Al terminar sabrás:** preparar una versión de lanzamiento, firmarla y enviarla a Google Play y a la App Store.
+
+**Tiempo estimado:** 6 a 10 horas, más los días de revisión de cada tienda.
+
+**Temas:** íconos y nombre de la app, versiones, cuentas de desarrollador, firma y certificados, generar el archivo de carga, revisión de la tienda.
+
+| Recurso | Tipo | Idioma | Costo | Por qué |
+| --- | --- | --- | --- | --- |
+| [Publicar en Android](https://docs.flutter.dev/deployment/android) | Guía | Inglés | Gratis | Firma, app bundle y envío a Google Play, paso a paso. |
+| [Publicar en iOS](https://docs.flutter.dev/deployment/ios) | Guía | Inglés | Gratis | Xcode, certificados y App Store Connect. |
+| [Lineamientos de revisión de la App Store](https://developer.apple.com/app-store/review/guidelines/) | Referencia | Inglés | Gratis | Lo que Apple rechaza; conviene leerlo antes de enviar. |
+| [Haz estas 3 cosas antes de subir tu app a la Play Store, AristiDevs](https://youtu.be/f02ZOf76qwk) | Video | Español | Gratis | Errores comunes antes del primer envío. |
+| [Cómo subir una app a la App Store, Actualízatec](https://www.youtube.com/watch?v=IlWkfCy3I9I) | Video | Español | Gratis | El proceso de Apple explicado en español. |
+
+**Práctica:** publica la app de tareas en una prueba interna de Google Play o en TestFlight. Sale bien si alguien más la instala desde la tienda.
+
+Las cuentas de desarrollador cuestan. Google Play cobra un pago único y Apple una cuota anual.
+
+## Cómo usar esta ruta
+
+- Sigue los módulos en orden. Si ya dominas un tema, lee la línea «Al terminar sabrás» y, si la cumples, pasa al siguiente.
+- Haz la práctica de cada módulo antes de avanzar. Es la forma de saber que aprendiste.
+- Para llevar tu avance, haz un fork del repositorio y marca esta lista:
+  - [ ] 0. Fundamentos de programación
+  - [ ] 1. Dart
+  - [ ] 2. Primeros pasos con Flutter
+  - [ ] 3. Apps reales
+  - [ ] 4. Publicar en las tiendas
+- Los tiempos son aproximados y suponen unas 5 a 8 horas por semana.
+
+También publico videos de Flutter en mi canal de YouTube: [@jamiglidev](https://www.youtube.com/@jamiglidev).
 
 ## Contribuir
-Siéntete libre de contribuir a este repositorio a través de correcciones, mejoras, ejemplos adicionales y cualquier otro material que pueda ayudar a los estudiantes en su ruta de aprendizaje en Flutter. Solo asegúrate de seguir las pautas de contribución establecidas en el archivo CONTRIBUTING.md.
+
+Si encuentras un enlace roto, un recurso mejor o un error, abre un issue o un pull request. Las pautas están en [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licencia
-Este repositorio se distribuye bajo la licencia MIT. Consulta el archivo LICENSE para más detalles.
+
+MIT. Consulta [LICENSE](LICENSE).
+
+---
+
+Última revisión de enlaces: diciembre de 2026.

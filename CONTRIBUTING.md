@@ -1,30 +1,32 @@
-# Contributing Guidelines
+# Cómo contribuir
 
-¡Hola! Estoy emocionado de que quieras contribuir a este proyecto. Antes de hacerlo, por favor tómate un momento para leer las siguientes reglas y asegúrate de seguir las mejores prácticas de colaboración.
+Gracias por querer mejorar esta ruta. Estas son las contribuciones más útiles:
 
-## ¿Cómo puedo contribuir?
+- Avisar de un enlace roto o desactualizado.
+- Proponer un recurso mejor que uno que ya está, sobre todo si es gratuito o está en español.
+- Corregir errores de redacción o de contenido.
+- Sugerir una práctica más clara para algún módulo.
 
-Puedes contribuir de muchas formas, ya sea mediante la creación de nuevos tutoriales, corrección de errores en la documentación, sugerencia de nuevas características, etc. 
+## Pasos
 
-Antes de comenzar, por favor, asegúrate de tener una cuenta en GitHub y haber iniciado sesión. A continuación, sigue estos pasos:
+1. Abre un issue que explique el cambio. Para algo pequeño, como una errata o un enlace roto, puedes ir directo al paso 2.
+2. Haz un fork del repositorio y crea una rama con un nombre descriptivo, por ejemplo `fix/enlace-modulo-3`.
+3. Haz el cambio y abre un pull request hacia `main`. En la descripción, di qué cambiaste y por qué.
 
-1. Fork este repositorio
-2. Crea una nueva rama para tu contribución
-3. Haz tus cambios y mejoras en esa rama
-4. Envía un pull request
+## Criterios para agregar un recurso
 
-## Reglas de contribución
+- Que esté vigente y funcione con la versión actual de Flutter y Dart.
+- Que enseñe algo que el módulo ya cubre. Si es un tema nuevo, propónlo primero en un issue.
+- Que indique tipo, idioma y si es de pago, igual que el resto de la tabla.
+- Que tenga una línea de «por qué» que explique qué aporta frente a los demás.
+- Si es tuyo, dilo en el pull request.
 
-Por favor, asegúrate de seguir estas reglas para contribuir en este proyecto:
+## Estilo de escritura
 
-- No incluyas código que no sea tuyo sin la debida autorización del autor original.
-- Asegúrate de que tu contribución sea original y no haya sido presentada anteriormente por otra persona.
-- Usa un lenguaje respetuoso y amigable en tus comunicaciones.
-- Procura ser claro y detallado en tu contribución, explicando tu razonamiento y tus decisiones.
-- Siempre respeta las reglas de conducta de la comunidad de GitHub.
+- Frases cortas, en voz activa y tuteando.
+- Sin emojis en los títulos y sin adjetivos de relleno como «increíble» o «definitivo».
+- Si una afirmación depende de una versión o de una fecha, menciónala.
 
-## ¿Cómo puedo obtener ayuda?
+## Conducta
 
-Si tienes preguntas sobre cómo contribuir, no dudes en contactar conmigo en el correo electrónico o en mi canal de YouTube. También puedes revisar la documentación existente para encontrar información adicional.
-
-¡Gracias por tu interés en contribuir a este proyecto! Espero ver tus valiosas contribuciones pronto.
+Se aplican las [pautas de la comunidad de GitHub](https://docs.github.com/es/site-policy/github-terms/github-community-guidelines). Trata a los demás con respeto.
